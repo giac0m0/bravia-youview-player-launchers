@@ -1,5 +1,6 @@
 # Discontinued
-Unfortunately I do not have the time to maintain it nor do I have enough knowhow to address issues for newer TVs. So I will be archiving this repo. Please feel free to fork it or otherwise happy to be contacted if you would like to take over.
+Unfortunately the original developer did not have the time to maintain it nor do I have enough knowhow to address issues for newer TVs.  Please feel free to fork it or otherwise contacted the original developer if you would like to take over.
+https://github.com/hoshsadiq/bravia-youview-player-launchers/releases
 
 # bravia-youview-player-launchers
 
